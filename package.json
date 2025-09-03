@@ -1,0 +1,28 @@
+{
+  "name": "express-book-app",
+  "version": "1.0.0",
+  "description": "booking app",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js"
+  },
+  "author": "VDS",
+  "license": "ISC",
+  "dependencies": {
+    "@sentry/node": "^10.8.0",
+    "@sentry/profiling-node": "^10.8.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "express-oauth2-jwt-bearer": "^1.7.0",
+    "jsonwebtoken": "^9.0.2",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0",
+    "uuid": "^11.1.0",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

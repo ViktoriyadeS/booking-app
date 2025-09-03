@@ -1,0 +1,65 @@
+{
+    "properties": [
+      {
+        "id": "e8b1a1a2-4f95-45f3-bbfd-4e6f0aabf9dc",
+        "hostId": "9c4b1ef3-f6ad-41e0-bcc5-bdfd9a48f933",
+        "title": "Cozy Cabin in the Woods",
+        "description": "A peaceful getaway surrounded by trees, perfect for unplugging.",
+        "location": "Asheville, NC",
+        "pricePerNight": 120.50,
+        "bedroomCount": 2,
+        "bathroomCount": 1,
+        "maxGuestCount": 4,
+        "rating": 5
+      },
+      {
+        "id": "5a7e8e2e-0e3b-4b14-b173-2e2ab78f4f1c",
+        "hostId": "d6c6a4c4-9464-4b21-934d-1f602dfc31f2",
+        "title": "Modern Loft Downtown",
+        "description": "Stylish loft with skyline views and walkable access to nightlife.",
+        "location": "New York, NY",
+        "pricePerNight": 210.00,
+        "bedroomCount": 1,
+        "bathroomCount": 1,
+        "maxGuestCount": 2,
+        "rating": 4
+      },
+      {
+        "id": "2fd75c2b-7ed4-490f-81fd-65d25f3c54e2",
+        "hostId": "91b82ad1-ef0a-4ab6-8417-5b9f2fdbbc3e",
+        "title": "Beachfront Bungalow",
+        "description": "Wake up to the sound of waves just steps from your door.",
+        "location": "Santa Monica, CA",
+        "pricePerNight": 340.75,
+        "bedroomCount": 3,
+        "bathroomCount": 2,
+        "maxGuestCount": 6,
+        "rating": 5
+      },
+      {
+        "id": "e1be0bd9-6f61-4b62-8496-63eb03a11a30",
+        "hostId": "6f3f2ecb-8598-4a4e-84d1-3b1f8f8d6fd9",
+        "title": "Quiet Mountain Retreat",
+        "description": "Rustic charm with modern amenities tucked in the hills.",
+        "location": "Boulder, CO",
+        "pricePerNight": 180.00,
+        "bedroomCount": 2,
+        "bathroomCount": 2,
+        "maxGuestCount": 5,
+        "rating": 4
+      },
+      {
+        "id": "3b0f1e5c-1d5c-4a0a-9b9c-0b6a5b9b0e1d",
+        "hostId": "82e02c2d-4b4e-45a1-bfdd-3c1fa0f5f004",
+        "title": "City Center Apartment",
+        "description": "Modern apartment in the heart of downtown, close to everything.",
+        "location": "Chicago, IL",
+        "pricePerNight": 160.00,
+        "bedroomCount": 1,
+        "bathroomCount": 1,
+        "maxGuestCount": 3,
+        "rating": 3
+      }
+    ]
+  }
+  
