@@ -1,0 +1,78 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+  previewFeatures = ["driverAdapters"]
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id          String     @id @default(uuid())
+  username    String     @unique
+  password    String
+  fullName    String
+  email       String     @unique
+  phoneNumber String?
+  pictureUrl  String?
+  role        Role       @default(GUEST)
+
+  // Relations
+  bookings Booking[]
+  reviews  Review[]
+  listings Property[]   @relation("HostProperties")
+}
+
+model Property {
+  id            String     @id @default(uuid())
+  hostId        String
+  host          User       @relation("HostProperties", fields: [hostId], references: [id])
+  title         String
+  description   String
+  location      String
+  pricePerNight Float
+  bedroomCount  Int
+  bathroomCount Int
+  maxGuestCount Int
+  rating        Int?
+
+  bookings Booking[]
+  reviews  Review[]
+}
+
+model Booking {
+  id             String   @id @default(uuid())
+  userId         String
+  propertyId     String
+  checkInDate    DateTime
+  checkOutDate   DateTime
+  numberOfGuests Int
+  totalPrice     Float
+  bookingStatus  String
+
+  user     User     @relation(fields: [userId], references: [id])
+  property Property @relation(fields: [propertyId], references: [id])
+}
+
+model Review {
+  id         String   @id @default(uuid())
+  userId     String
+  propertyId String
+  rating     Int
+  comment    String?
+
+  user     User     @relation(fields: [userId], references: [id])
+  property Property @relation(fields: [propertyId], references: [id])
+}
+
+enum Role {
+  GUEST
+  HOST
+}
